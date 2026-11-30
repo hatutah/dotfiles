@@ -5,6 +5,9 @@ setopt HIST_IGNORE_DUPS EXTENDED_HISTORY
 setopt SHARE_HISTORY HIST_EXPIRE_DUPS_FIRST HIST_IGNORE_SPACE HIST_VERIFY   # tabs share; " cmd" stays out; !! shows before running
 setopt INTERACTIVE_COMMENTS   # allow trailing # comments on the command line
 
+# Secrative
+export SSH_AUTH_SOCK=/Users/hatutah/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh
+
 # Completion
 autoload -Uz compinit && compinit
 setopt COMPLETE_IN_WORD ALWAYS_TO_END AUTO_MENU
